@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131c">
+  <title>che1sea — Mastery Gallery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="eyebrow">RETROACHIEVEMENTS COLLECTION</div>
+      <h1><span class="accent">che1sea</span> / Mastery Gallery</h1>
+      <p class="intro">A gallery of games mastered.</p>
+    </header>
+
+    <section class="toolbar" aria-label="Gallery controls">
+      <div id="count" class="count">Loading collection…</div>
+      <input id="search" type="search" placeholder="Search games…" aria-label="Search games">
+    </section>
+
+    <section id="gallery" class="gallery" aria-live="polite"></section>
+    <p id="message" class="message"></p>
+
+    <footer>
+      Game data and artwork provided by <a href="https://retroachievements.org/" target="_blank" rel="noreferrer">RetroAchievements</a>.
+    </footer>
+  </main>
+
+  <dialog id="viewer" class="viewer">
+    <button id="close" class="close" aria-label="Close">×</button>
+    <img id="viewer-image" alt="">
+    <h2 id="viewer-title"></h2>
+    <p id="viewer-console"></p>
+    <a id="viewer-link" target="_blank" rel="noreferrer">View game on RetroAchievements ↗</a>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
